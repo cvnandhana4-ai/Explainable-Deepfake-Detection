@@ -1,0 +1,73 @@
+CROSS-SPLIT DUPLICATE SUMMARY
+
+Total groups: 146
+
+Split combinations:
+Test + Train: 49
+Train + Validation: 97
+
+Label combinations:
+REAL: 54
+FAKE: 92
+
+EXAMPLE DUPLICATE GROUPS
+
+Group 1
+Train REAL: 1024.jpg
+Train REAL: 1536.jpg
+Train REAL: 512.jpg
+Test REAL: 0.jpg
+
+Group 2
+Train REAL: 1025.jpg
+Train REAL: 1537.jpg
+Train REAL: 513.jpg
+Test REAL: 1.jpg
+
+Group 3
+Train REAL: 1026.jpg
+Train REAL: 1538.jpg
+Train REAL: 514.jpg
+Test REAL: 2.jpg
+
+Group 4
+Train REAL: 1027.jpg
+Train REAL: 1539.jpg
+Train REAL: 515.jpg
+Test REAL: 3.jpg
+
+Group 5
+Train REAL: 1028.jpg
+Train REAL: 1540.jpg
+Train REAL: 516.jpg
+Test REAL: 4.jpg
+
+Group 6
+Train REAL: 1029.jpg
+Train REAL: 1541.jpg
+Train REAL: 517.jpg
+Test REAL: 5.jpg
+
+Group 7
+Train REAL: 1030.jpg
+Train REAL: 1542.jpg
+Train REAL: 518.jpg
+Test REAL: 6.jpg
+
+Group 8
+Train REAL: 1031.jpg
+Train REAL: 1543.jpg
+Train REAL: 519.jpg
+Test REAL: 7.jpg
+
+Group 9
+Train REAL: 1032.jpg
+Train REAL: 1544.jpg
+Train REAL: 520.jpg
+Test REAL: 8.jpg
+
+Group 10
+Train REAL: 1033.jpg
+Train REAL: 1545.jpg
+Train REAL: 521.jpg
+Test REAL: 9.jpg

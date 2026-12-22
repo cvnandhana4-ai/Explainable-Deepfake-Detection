@@ -1,0 +1,876 @@
+
+Duplicate Group 1
+Train REAL: 1024.jpg
+Train REAL: 1536.jpg
+Train REAL: 512.jpg
+Test REAL: 0.jpg
+
+Duplicate Group 2
+Train REAL: 1025.jpg
+Train REAL: 1537.jpg
+Train REAL: 513.jpg
+Test REAL: 1.jpg
+
+Duplicate Group 3
+Train REAL: 1026.jpg
+Train REAL: 1538.jpg
+Train REAL: 514.jpg
+Test REAL: 2.jpg
+
+Duplicate Group 4
+Train REAL: 1027.jpg
+Train REAL: 1539.jpg
+Train REAL: 515.jpg
+Test REAL: 3.jpg
+
+Duplicate Group 5
+Train REAL: 1028.jpg
+Train REAL: 1540.jpg
+Train REAL: 516.jpg
+Test REAL: 4.jpg
+
+Duplicate Group 6
+Train REAL: 1029.jpg
+Train REAL: 1541.jpg
+Train REAL: 517.jpg
+Test REAL: 5.jpg
+
+Duplicate Group 7
+Train REAL: 1030.jpg
+Train REAL: 1542.jpg
+Train REAL: 518.jpg
+Test REAL: 6.jpg
+
+Duplicate Group 8
+Train REAL: 1031.jpg
+Train REAL: 1543.jpg
+Train REAL: 519.jpg
+Test REAL: 7.jpg
+
+Duplicate Group 9
+Train REAL: 1032.jpg
+Train REAL: 1544.jpg
+Train REAL: 520.jpg
+Test REAL: 8.jpg
+
+Duplicate Group 10
+Train REAL: 1033.jpg
+Train REAL: 1545.jpg
+Train REAL: 521.jpg
+Test REAL: 9.jpg
+
+Duplicate Group 11
+Train REAL: 1034.jpg
+Train REAL: 1546.jpg
+Train REAL: 522.jpg
+Test REAL: 10.jpg
+
+Duplicate Group 12
+Train REAL: 1035.jpg
+Train REAL: 1547.jpg
+Train REAL: 523.jpg
+Test REAL: 11.jpg
+
+Duplicate Group 13
+Train REAL: 1036.jpg
+Train REAL: 1548.jpg
+Train REAL: 524.jpg
+Test REAL: 12.jpg
+
+Duplicate Group 14
+Train REAL: 1037.jpg
+Train REAL: 1549.jpg
+Train REAL: 525.jpg
+Test REAL: 13.jpg
+
+Duplicate Group 15
+Train REAL: 1038.jpg
+Train REAL: 1550.jpg
+Train REAL: 526.jpg
+Test REAL: 14.jpg
+
+Duplicate Group 16
+Train REAL: 1039.jpg
+Train REAL: 1551.jpg
+Train REAL: 527.jpg
+Test REAL: 15.jpg
+
+Duplicate Group 17
+Train REAL: 1040.jpg
+Train REAL: 1552.jpg
+Train REAL: 528.jpg
+Test REAL: 16.jpg
+
+Duplicate Group 18
+Train REAL: 1041.jpg
+Train REAL: 1553.jpg
+Train REAL: 529.jpg
+Test REAL: 17.jpg
+
+Duplicate Group 19
+Train REAL: 1042.jpg
+Train REAL: 1554.jpg
+Train REAL: 530.jpg
+Test REAL: 18.jpg
+
+Duplicate Group 20
+Train REAL: 1043.jpg
+Train REAL: 1555.jpg
+Train REAL: 531.jpg
+Test REAL: 19.jpg
+
+Duplicate Group 21
+Train REAL: 1044.jpg
+Train REAL: 1556.jpg
+Train REAL: 532.jpg
+Test REAL: 20.jpg
+
+Duplicate Group 22
+Train REAL: 1045.jpg
+Train REAL: 1557.jpg
+Train REAL: 533.jpg
+Test REAL: 21.jpg
+
+Duplicate Group 23
+Train REAL: 1046.jpg
+Train REAL: 1558.jpg
+Train REAL: 534.jpg
+Test REAL: 22.jpg
+
+Duplicate Group 24
+Train REAL: 1047.jpg
+Train REAL: 1559.jpg
+Train REAL: 535.jpg
+Test REAL: 23.jpg
+
+Duplicate Group 25
+Train REAL: 1048.jpg
+Train REAL: 1560.jpg
+Train REAL: 536.jpg
+Test REAL: 24.jpg
+
+Duplicate Group 26
+Train REAL: 1049.jpg
+Train REAL: 1561.jpg
+Train REAL: 537.jpg
+Test REAL: 25.jpg
+
+Duplicate Group 27
+Train REAL: 1050.jpg
+Train REAL: 1562.jpg
+Train REAL: 538.jpg
+Test REAL: 26.jpg
+
+Duplicate Group 28
+Train REAL: 1051.jpg
+Train REAL: 1563.jpg
+Train REAL: 539.jpg
+Validation REAL: 27.jpg
+
+Duplicate Group 29
+Train REAL: 1052.jpg
+Train REAL: 1564.jpg
+Train REAL: 540.jpg
+Validation REAL: 28.jpg
+
+Duplicate Group 30
+Train REAL: 1053.jpg
+Train REAL: 1565.jpg
+Train REAL: 541.jpg
+Validation REAL: 29.jpg
+
+Duplicate Group 31
+Train REAL: 1054.jpg
+Train REAL: 1566.jpg
+Train REAL: 542.jpg
+Validation REAL: 30.jpg
+
+Duplicate Group 32
+Train REAL: 1055.jpg
+Train REAL: 1567.jpg
+Train REAL: 543.jpg
+Validation REAL: 31.jpg
+
+Duplicate Group 33
+Train REAL: 1056.jpg
+Train REAL: 1568.jpg
+Train REAL: 544.jpg
+Validation REAL: 32.jpg
+
+Duplicate Group 34
+Train REAL: 1057.jpg
+Train REAL: 1569.jpg
+Train REAL: 545.jpg
+Validation REAL: 33.jpg
+
+Duplicate Group 35
+Train REAL: 1058.jpg
+Train REAL: 1570.jpg
+Train REAL: 546.jpg
+Validation REAL: 34.jpg
+
+Duplicate Group 36
+Train REAL: 1059.jpg
+Train REAL: 1571.jpg
+Validation REAL: 35.jpg
+
+Duplicate Group 37
+Train REAL: 1060.jpg
+Train REAL: 1572.jpg
+Train REAL: 548.jpg
+Validation REAL: 36.jpg
+
+Duplicate Group 38
+Train REAL: 1061.jpg
+Train REAL: 1573.jpg
+Train REAL: 549.jpg
+Validation REAL: 37.jpg
+
+Duplicate Group 39
+Train REAL: 1062.jpg
+Train REAL: 1574.jpg
+Train REAL: 550.jpg
+Validation REAL: 38.jpg
+
+Duplicate Group 40
+Train REAL: 1063.jpg
+Train REAL: 1575.jpg
+Train REAL: 551.jpg
+Validation REAL: 39.jpg
+
+Duplicate Group 41
+Train REAL: 1064.jpg
+Train REAL: 1576.jpg
+Train REAL: 552.jpg
+Validation REAL: 40.jpg
+
+Duplicate Group 42
+Train REAL: 1065.jpg
+Train REAL: 1577.jpg
+Train REAL: 553.jpg
+Validation REAL: 41.jpg
+
+Duplicate Group 43
+Train REAL: 1066.jpg
+Train REAL: 1578.jpg
+Train REAL: 554.jpg
+Validation REAL: 42.jpg
+
+Duplicate Group 44
+Train REAL: 1067.jpg
+Train REAL: 1579.jpg
+Train REAL: 555.jpg
+Validation REAL: 43.jpg
+
+Duplicate Group 45
+Train REAL: 1068.jpg
+Train REAL: 1580.jpg
+Train REAL: 556.jpg
+Validation REAL: 44.jpg
+
+Duplicate Group 46
+Train REAL: 1069.jpg
+Train REAL: 1581.jpg
+Train REAL: 557.jpg
+Validation REAL: 45.jpg
+
+Duplicate Group 47
+Train REAL: 1070.jpg
+Train REAL: 1582.jpg
+Train REAL: 558.jpg
+Validation REAL: 46.jpg
+
+Duplicate Group 48
+Train REAL: 1071.jpg
+Train REAL: 1583.jpg
+Train REAL: 559.jpg
+Validation REAL: 47.jpg
+
+Duplicate Group 49
+Train REAL: 1072.jpg
+Train REAL: 1584.jpg
+Train REAL: 560.jpg
+Validation REAL: 48.jpg
+
+Duplicate Group 50
+Train REAL: 1073.jpg
+Train REAL: 1585.jpg
+Train REAL: 561.jpg
+Validation REAL: 49.jpg
+
+Duplicate Group 51
+Train REAL: 1074.jpg
+Train REAL: 1586.jpg
+Train REAL: 562.jpg
+Validation REAL: 50.jpg
+
+Duplicate Group 52
+Train REAL: 1075.jpg
+Train REAL: 1587.jpg
+Train REAL: 563.jpg
+Validation REAL: 51.jpg
+
+Duplicate Group 53
+Train REAL: 1076.jpg
+Train REAL: 1588.jpg
+Train REAL: 564.jpg
+Validation REAL: 52.jpg
+
+Duplicate Group 54
+Train REAL: 1077.jpg
+Train REAL: 1589.jpg
+Train REAL: 565.jpg
+Validation REAL: 53.jpg
+
+Duplicate Group 55
+Train FAKE: 090_13.png
+Train FAKE: 094_13.png
+Train FAKE: 098_9.png
+Train FAKE: 102_12.png
+Train FAKE: 107_9.png
+Validation FAKE: 085_11.png
+
+Duplicate Group 56
+Train FAKE: 1024.jpg
+Train FAKE: 1536.jpg
+Train FAKE: 512.jpg
+Test FAKE: 0.jpg
+
+Duplicate Group 57
+Train FAKE: 1025.jpg
+Train FAKE: 1537.jpg
+Train FAKE: 513.jpg
+Test FAKE: 1.jpg
+
+Duplicate Group 58
+Train FAKE: 1026.jpg
+Train FAKE: 1538.jpg
+Train FAKE: 514.jpg
+Test FAKE: 2.jpg
+
+Duplicate Group 59
+Train FAKE: 1027.jpg
+Train FAKE: 1539.jpg
+Train FAKE: 515.jpg
+Test FAKE: 3.jpg
+
+Duplicate Group 60
+Train FAKE: 1028.jpg
+Train FAKE: 1540.jpg
+Train FAKE: 516.jpg
+Test FAKE: 4.jpg
+
+Duplicate Group 61
+Train FAKE: 1029.jpg
+Train FAKE: 1541.jpg
+Train FAKE: 517.jpg
+Test FAKE: 5.jpg
+
+Duplicate Group 62
+Train FAKE: 1030.jpg
+Train FAKE: 1542.jpg
+Train FAKE: 518.jpg
+Test FAKE: 6.jpg
+
+Duplicate Group 63
+Train FAKE: 1031.jpg
+Train FAKE: 1543.jpg
+Train FAKE: 519.jpg
+Test FAKE: 7.jpg
+
+Duplicate Group 64
+Train FAKE: 1032.jpg
+Train FAKE: 1544.jpg
+Train FAKE: 520.jpg
+Test FAKE: 8.jpg
+
+Duplicate Group 65
+Train FAKE: 1033.jpg
+Train FAKE: 1545.jpg
+Train FAKE: 521.jpg
+Test FAKE: 9.jpg
+
+Duplicate Group 66
+Train FAKE: 1034.jpg
+Train FAKE: 1546.jpg
+Train FAKE: 522.jpg
+Test FAKE: 10.jpg
+
+Duplicate Group 67
+Train FAKE: 1035.jpg
+Train FAKE: 1547.jpg
+Train FAKE: 523.jpg
+Test FAKE: 11.jpg
+
+Duplicate Group 68
+Train FAKE: 1036.jpg
+Train FAKE: 1548.jpg
+Train FAKE: 524.jpg
+Test FAKE: 12.jpg
+
+Duplicate Group 69
+Train FAKE: 1037.jpg
+Train FAKE: 1549.jpg
+Train FAKE: 525.jpg
+Test FAKE: 13.jpg
+
+Duplicate Group 70
+Train FAKE: 1038.jpg
+Train FAKE: 1550.jpg
+Train FAKE: 526.jpg
+Test FAKE: 14.jpg
+
+Duplicate Group 71
+Train FAKE: 1039.jpg
+Train FAKE: 1551.jpg
+Train FAKE: 527.jpg
+Test FAKE: 15.jpg
+
+Duplicate Group 72
+Train FAKE: 1040.jpg
+Train FAKE: 1552.jpg
+Train FAKE: 528.jpg
+Test FAKE: 16.jpg
+
+Duplicate Group 73
+Train FAKE: 1041.jpg
+Train FAKE: 1553.jpg
+Train FAKE: 529.jpg
+Test FAKE: 17.jpg
+
+Duplicate Group 74
+Train FAKE: 1042.jpg
+Train FAKE: 1554.jpg
+Train FAKE: 530.jpg
+Test FAKE: 18.jpg
+
+Duplicate Group 75
+Train FAKE: 1043.jpg
+Train FAKE: 1555.jpg
+Train FAKE: 531.jpg
+Test FAKE: 19.jpg
+
+Duplicate Group 76
+Train FAKE: 1044.jpg
+Train FAKE: 1556.jpg
+Train FAKE: 532.jpg
+Test FAKE: 20.jpg
+
+Duplicate Group 77
+Train FAKE: 1045.jpg
+Train FAKE: 1557.jpg
+Train FAKE: 533.jpg
+Test FAKE: 21.jpg
+
+Duplicate Group 78
+Train FAKE: 1046.jpg
+Train FAKE: 1558.jpg
+Train FAKE: 534.jpg
+Validation FAKE: 22.jpg
+
+Duplicate Group 79
+Train FAKE: 1047.jpg
+Train FAKE: 1559.jpg
+Train FAKE: 535.jpg
+Validation FAKE: 23.jpg
+
+Duplicate Group 80
+Train FAKE: 1048.jpg
+Train FAKE: 1560.jpg
+Train FAKE: 536.jpg
+Validation FAKE: 24.jpg
+
+Duplicate Group 81
+Train FAKE: 1049.jpg
+Train FAKE: 1561.jpg
+Train FAKE: 537.jpg
+Validation FAKE: 25.jpg
+
+Duplicate Group 82
+Train FAKE: 1050.jpg
+Train FAKE: 1562.jpg
+Train FAKE: 538.jpg
+Validation FAKE: 26.jpg
+
+Duplicate Group 83
+Train FAKE: 1051.jpg
+Train FAKE: 1563.jpg
+Train FAKE: 539.jpg
+Validation FAKE: 27.jpg
+
+Duplicate Group 84
+Train FAKE: 1052.jpg
+Train FAKE: 1564.jpg
+Train FAKE: 540.jpg
+Validation FAKE: 28.jpg
+
+Duplicate Group 85
+Train FAKE: 1053.jpg
+Train FAKE: 1565.jpg
+Train FAKE: 541.jpg
+Validation FAKE: 29.jpg
+
+Duplicate Group 86
+Train FAKE: 1054.jpg
+Train FAKE: 1566.jpg
+Train FAKE: 542.jpg
+Validation FAKE: 30.jpg
+
+Duplicate Group 87
+Train FAKE: 1055.jpg
+Train FAKE: 1567.jpg
+Train FAKE: 543.jpg
+Validation FAKE: 31.jpg
+
+Duplicate Group 88
+Train FAKE: 1056.jpg
+Train FAKE: 1568.jpg
+Train FAKE: 544.jpg
+Validation FAKE: 32.jpg
+
+Duplicate Group 89
+Train FAKE: 1057.jpg
+Train FAKE: 1569.jpg
+Train FAKE: 545.jpg
+Validation FAKE: 33.jpg
+
+Duplicate Group 90
+Train FAKE: 1058.jpg
+Train FAKE: 1570.jpg
+Train FAKE: 546.jpg
+Validation FAKE: 34.jpg
+
+Duplicate Group 91
+Train FAKE: 1059.jpg
+Train FAKE: 1571.jpg
+Train FAKE: 547.jpg
+Validation FAKE: 35.jpg
+
+Duplicate Group 92
+Train FAKE: 1060.jpg
+Train FAKE: 1572.jpg
+Train FAKE: 548.jpg
+Validation FAKE: 36.jpg
+
+Duplicate Group 93
+Train FAKE: 1061.jpg
+Train FAKE: 1573.jpg
+Train FAKE: 549.jpg
+Validation FAKE: 37.jpg
+
+Duplicate Group 94
+Train FAKE: 1062.jpg
+Train FAKE: 1574.jpg
+Train FAKE: 550.jpg
+Validation FAKE: 38.jpg
+
+Duplicate Group 95
+Train FAKE: 1063.jpg
+Train FAKE: 1575.jpg
+Train FAKE: 551.jpg
+Validation FAKE: 39.jpg
+
+Duplicate Group 96
+Train FAKE: 1064.jpg
+Train FAKE: 1576.jpg
+Train FAKE: 552.jpg
+Validation FAKE: 40.jpg
+
+Duplicate Group 97
+Train FAKE: 1065.jpg
+Train FAKE: 1577.jpg
+Train FAKE: 553.jpg
+Validation FAKE: 41.jpg
+
+Duplicate Group 98
+Train FAKE: 1066.jpg
+Train FAKE: 1578.jpg
+Train FAKE: 554.jpg
+Validation FAKE: 42.jpg
+
+Duplicate Group 99
+Train FAKE: 1067.jpg
+Train FAKE: 1579.jpg
+Train FAKE: 555.jpg
+Validation FAKE: 43.jpg
+
+Duplicate Group 100
+Train FAKE: 1068.jpg
+Train FAKE: 1580.jpg
+Train FAKE: 556.jpg
+Validation FAKE: 44.jpg
+
+Duplicate Group 101
+Train FAKE: 1069.jpg
+Train FAKE: 1581.jpg
+Train FAKE: 557.jpg
+Validation FAKE: 45.jpg
+
+Duplicate Group 102
+Train FAKE: 1070.jpg
+Train FAKE: 1582.jpg
+Train FAKE: 558.jpg
+Validation FAKE: 46.jpg
+
+Duplicate Group 103
+Train FAKE: 1071.jpg
+Train FAKE: 1583.jpg
+Train FAKE: 559.jpg
+Validation FAKE: 47.jpg
+
+Duplicate Group 104
+Train FAKE: 1072.jpg
+Train FAKE: 1584.jpg
+Train FAKE: 560.jpg
+Validation FAKE: 48.jpg
+
+Duplicate Group 105
+Train FAKE: 1073.jpg
+Train FAKE: 1585.jpg
+Train FAKE: 561.jpg
+Validation FAKE: 49.jpg
+
+Duplicate Group 106
+Train FAKE: 1074.jpg
+Train FAKE: 1586.jpg
+Train FAKE: 562.jpg
+Validation FAKE: 50.jpg
+
+Duplicate Group 107
+Train FAKE: 1075.jpg
+Train FAKE: 1587.jpg
+Train FAKE: 563.jpg
+Validation FAKE: 51.jpg
+
+Duplicate Group 108
+Train FAKE: 1076.jpg
+Train FAKE: 1588.jpg
+Train FAKE: 564.jpg
+Validation FAKE: 52.jpg
+
+Duplicate Group 109
+Train FAKE: 1077.jpg
+Train FAKE: 1589.jpg
+Train FAKE: 565.jpg
+Validation FAKE: 53.jpg
+
+Duplicate Group 110
+Train FAKE: 1078.jpg
+Train FAKE: 1590.jpg
+Train FAKE: 566.jpg
+Validation FAKE: 54.jpg
+
+Duplicate Group 111
+Train FAKE: 1079.jpg
+Train FAKE: 1591.jpg
+Train FAKE: 567.jpg
+Validation FAKE: 55.jpg
+
+Duplicate Group 112
+Train FAKE: 1080.jpg
+Train FAKE: 1592.jpg
+Train FAKE: 568.jpg
+Validation FAKE: 56.jpg
+
+Duplicate Group 113
+Train FAKE: 1081.jpg
+Train FAKE: 1593.jpg
+Train FAKE: 569.jpg
+Validation FAKE: 57.jpg
+
+Duplicate Group 114
+Train FAKE: 1082.jpg
+Train FAKE: 1594.jpg
+Train FAKE: 570.jpg
+Validation FAKE: 58.jpg
+
+Duplicate Group 115
+Train FAKE: 1083.jpg
+Train FAKE: 1595.jpg
+Train FAKE: 571.jpg
+Validation FAKE: 59.jpg
+
+Duplicate Group 116
+Train FAKE: 1084.jpg
+Train FAKE: 1596.jpg
+Train FAKE: 572.jpg
+Validation FAKE: 60.jpg
+
+Duplicate Group 117
+Train FAKE: 1085.jpg
+Train FAKE: 1597.jpg
+Train FAKE: 573.jpg
+Validation FAKE: 61.jpg
+
+Duplicate Group 118
+Train FAKE: 1086.jpg
+Train FAKE: 1598.jpg
+Train FAKE: 574.jpg
+Validation FAKE: 62.jpg
+
+Duplicate Group 119
+Train FAKE: 1087.jpg
+Train FAKE: 1599.jpg
+Train FAKE: 575.jpg
+Validation FAKE: 63.jpg
+
+Duplicate Group 120
+Train FAKE: 1088.jpg
+Train FAKE: 1600.jpg
+Train FAKE: 576.jpg
+Validation FAKE: 64.jpg
+
+Duplicate Group 121
+Train FAKE: 1089.jpg
+Train FAKE: 1601.jpg
+Train FAKE: 577.jpg
+Validation FAKE: 65.jpg
+
+Duplicate Group 122
+Train FAKE: 1090.jpg
+Train FAKE: 1602.jpg
+Train FAKE: 578.jpg
+Validation FAKE: 66.jpg
+
+Duplicate Group 123
+Train FAKE: 1091.jpg
+Train FAKE: 1603.jpg
+Train FAKE: 579.jpg
+Validation FAKE: 67.jpg
+
+Duplicate Group 124
+Train FAKE: 1092.jpg
+Train FAKE: 1604.jpg
+Train FAKE: 580.jpg
+Validation FAKE: 68.jpg
+
+Duplicate Group 125
+Train FAKE: 1093.jpg
+Train FAKE: 1605.jpg
+Train FAKE: 581.jpg
+Validation FAKE: 69.jpg
+
+Duplicate Group 126
+Train FAKE: 1094.jpg
+Train FAKE: 1606.jpg
+Train FAKE: 582.jpg
+Validation FAKE: 70.jpg
+
+Duplicate Group 127
+Train FAKE: 1095.jpg
+Train FAKE: 1607.jpg
+Train FAKE: 583.jpg
+Validation FAKE: 71.jpg
+
+Duplicate Group 128
+Train FAKE: 1097.jpg
+Train FAKE: 1609.jpg
+Train FAKE: 585.jpg
+Validation FAKE: 73.jpg
+
+Duplicate Group 129
+Train FAKE: 1098.jpg
+Train FAKE: 1610.jpg
+Train FAKE: 586.jpg
+Validation FAKE: 74.jpg
+
+Duplicate Group 130
+Train FAKE: 1099.jpg
+Train FAKE: 1611.jpg
+Train FAKE: 587.jpg
+Validation FAKE: 75.jpg
+
+Duplicate Group 131
+Train FAKE: 1100.jpg
+Train FAKE: 1612.jpg
+Train FAKE: 588.jpg
+Validation FAKE: 76.jpg
+
+Duplicate Group 132
+Train FAKE: 1101.jpg
+Train FAKE: 1613.jpg
+Train FAKE: 589.jpg
+Validation FAKE: 77.jpg
+
+Duplicate Group 133
+Train FAKE: 1102.jpg
+Train FAKE: 1614.jpg
+Train FAKE: 590.jpg
+Validation FAKE: 78.jpg
+
+Duplicate Group 134
+Train FAKE: 1103.jpg
+Train FAKE: 1615.jpg
+Train FAKE: 591.jpg
+Validation FAKE: 79.jpg
+
+Duplicate Group 135
+Train FAKE: 1104.jpg
+Train FAKE: 1616.jpg
+Train FAKE: 592.jpg
+Validation FAKE: 80.jpg
+
+Duplicate Group 136
+Train FAKE: 1105.jpg
+Train FAKE: 1617.jpg
+Train FAKE: 593.jpg
+Validation FAKE: 81.jpg
+
+Duplicate Group 137
+Train FAKE: 1106.jpg
+Train FAKE: 1618.jpg
+Train FAKE: 594.jpg
+Validation FAKE: 82.jpg
+
+Duplicate Group 138
+Train FAKE: 1107.jpg
+Train FAKE: 1619.jpg
+Train FAKE: 595.jpg
+Validation FAKE: 83.jpg
+
+Duplicate Group 139
+Train FAKE: 1108.jpg
+Train FAKE: 1620.jpg
+Train FAKE: 596.jpg
+Validation FAKE: 84.jpg
+
+Duplicate Group 140
+Train FAKE: 1109.jpg
+Train FAKE: 1621.jpg
+Train FAKE: 597.jpg
+Validation FAKE: 85.jpg
+
+Duplicate Group 141
+Train FAKE: 1110.jpg
+Train FAKE: 1622.jpg
+Train FAKE: 598.jpg
+Validation FAKE: 86.jpg
+
+Duplicate Group 142
+Train FAKE: 1111.jpg
+Train FAKE: 1623.jpg
+Train FAKE: 599.jpg
+Validation FAKE: 87.jpg
+
+Duplicate Group 143
+Train FAKE: 1112.jpg
+Train FAKE: 1624.jpg
+Train FAKE: 600.jpg
+Validation FAKE: 88.jpg
+
+Duplicate Group 144
+Train FAKE: 1113.jpg
+Train FAKE: 1625.jpg
+Train FAKE: 601.jpg
+Validation FAKE: 89.jpg
+
+Duplicate Group 145
+Train FAKE: 1114.jpg
+Train FAKE: 1626.jpg
+Train FAKE: 602.jpg
+Validation FAKE: 90.jpg
+
+Duplicate Group 146
+Train FAKE: 1608.jpg
+Train FAKE: 584.jpg
+Validation FAKE: 72.jpg

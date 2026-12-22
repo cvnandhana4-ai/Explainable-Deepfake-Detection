@@ -1,0 +1,1024 @@
+CROSS-SPLIT DUPLICATE DETAILS
+============================================================
+
+Duplicate Group 1
+MD5 Hash: fcbc7d5a403e566a980dc6ff8d3c742e
+Train REAL: 1024.jpg
+Train REAL: 1536.jpg
+Train REAL: 512.jpg
+Test REAL: 0.jpg
+
+Duplicate Group 2
+MD5 Hash: f77ef9445dfaf551d9a16fdd486d64ef
+Train REAL: 1025.jpg
+Train REAL: 1537.jpg
+Train REAL: 513.jpg
+Test REAL: 1.jpg
+
+Duplicate Group 3
+MD5 Hash: 1b0f1c07a852e22d56499dccdf4e5b8f
+Train REAL: 1026.jpg
+Train REAL: 1538.jpg
+Train REAL: 514.jpg
+Test REAL: 2.jpg
+
+Duplicate Group 4
+MD5 Hash: 62390857919c1e8bccb04e41acb5e00b
+Train REAL: 1027.jpg
+Train REAL: 1539.jpg
+Train REAL: 515.jpg
+Test REAL: 3.jpg
+
+Duplicate Group 5
+MD5 Hash: b0b3846aaf54ad7344f015bb76422c23
+Train REAL: 1028.jpg
+Train REAL: 1540.jpg
+Train REAL: 516.jpg
+Test REAL: 4.jpg
+
+Duplicate Group 6
+MD5 Hash: d274bba3ed889d1c9ee28638eb09ff19
+Train REAL: 1029.jpg
+Train REAL: 1541.jpg
+Train REAL: 517.jpg
+Test REAL: 5.jpg
+
+Duplicate Group 7
+MD5 Hash: 061fbd4f70ac752998963ceda4b6b71a
+Train REAL: 1030.jpg
+Train REAL: 1542.jpg
+Train REAL: 518.jpg
+Test REAL: 6.jpg
+
+Duplicate Group 8
+MD5 Hash: db1ceb08a0c34b0457d2266a7590de86
+Train REAL: 1031.jpg
+Train REAL: 1543.jpg
+Train REAL: 519.jpg
+Test REAL: 7.jpg
+
+Duplicate Group 9
+MD5 Hash: 64eafb757021f1418f8d3cb74ad56220
+Train REAL: 1032.jpg
+Train REAL: 1544.jpg
+Train REAL: 520.jpg
+Test REAL: 8.jpg
+
+Duplicate Group 10
+MD5 Hash: 9cbf7ae3becfe9adca3d08c213e3cc7e
+Train REAL: 1033.jpg
+Train REAL: 1545.jpg
+Train REAL: 521.jpg
+Test REAL: 9.jpg
+
+Duplicate Group 11
+MD5 Hash: 5d4436a0e257a44cdd96ea48ff12f04e
+Train REAL: 1034.jpg
+Train REAL: 1546.jpg
+Train REAL: 522.jpg
+Test REAL: 10.jpg
+
+Duplicate Group 12
+MD5 Hash: b1fb6e441498f207e6e7861375eb19b9
+Train REAL: 1035.jpg
+Train REAL: 1547.jpg
+Train REAL: 523.jpg
+Test REAL: 11.jpg
+
+Duplicate Group 13
+MD5 Hash: bf87157c90be51f9b85260d19037240a
+Train REAL: 1036.jpg
+Train REAL: 1548.jpg
+Train REAL: 524.jpg
+Test REAL: 12.jpg
+
+Duplicate Group 14
+MD5 Hash: c02d0cb0787963e1b2c595f927afe320
+Train REAL: 1037.jpg
+Train REAL: 1549.jpg
+Train REAL: 525.jpg
+Test REAL: 13.jpg
+
+Duplicate Group 15
+MD5 Hash: a03d63926e409950ee006b9d6dc2404c
+Train REAL: 1038.jpg
+Train REAL: 1550.jpg
+Train REAL: 526.jpg
+Test REAL: 14.jpg
+
+Duplicate Group 16
+MD5 Hash: ceea9748e9375b718f02c86a124ee016
+Train REAL: 1039.jpg
+Train REAL: 1551.jpg
+Train REAL: 527.jpg
+Test REAL: 15.jpg
+
+Duplicate Group 17
+MD5 Hash: 20cb145cf867e2114e4071463e100f2d
+Train REAL: 1040.jpg
+Train REAL: 1552.jpg
+Train REAL: 528.jpg
+Test REAL: 16.jpg
+
+Duplicate Group 18
+MD5 Hash: f8d9cd0fb2470bb0c74c0a75f1b9195a
+Train REAL: 1041.jpg
+Train REAL: 1553.jpg
+Train REAL: 529.jpg
+Test REAL: 17.jpg
+
+Duplicate Group 19
+MD5 Hash: 9651c3619eeed9b99f56399583e63dfb
+Train REAL: 1042.jpg
+Train REAL: 1554.jpg
+Train REAL: 530.jpg
+Test REAL: 18.jpg
+
+Duplicate Group 20
+MD5 Hash: 72b413916afb5432e868533bcd75c2b5
+Train REAL: 1043.jpg
+Train REAL: 1555.jpg
+Train REAL: 531.jpg
+Test REAL: 19.jpg
+
+Duplicate Group 21
+MD5 Hash: 5edbc5a3d3c63e461d8c441778b53655
+Train REAL: 1044.jpg
+Train REAL: 1556.jpg
+Train REAL: 532.jpg
+Test REAL: 20.jpg
+
+Duplicate Group 22
+MD5 Hash: db94d80ea0b6b0f88b1767041002084e
+Train REAL: 1045.jpg
+Train REAL: 1557.jpg
+Train REAL: 533.jpg
+Test REAL: 21.jpg
+
+Duplicate Group 23
+MD5 Hash: 79be13166ae39b7b16f2a29d27df0200
+Train REAL: 1046.jpg
+Train REAL: 1558.jpg
+Train REAL: 534.jpg
+Test REAL: 22.jpg
+
+Duplicate Group 24
+MD5 Hash: f7d93c342342e74143df6d11750bd035
+Train REAL: 1047.jpg
+Train REAL: 1559.jpg
+Train REAL: 535.jpg
+Test REAL: 23.jpg
+
+Duplicate Group 25
+MD5 Hash: f92186a0dda0be38cfe1f3f560e92b8c
+Train REAL: 1048.jpg
+Train REAL: 1560.jpg
+Train REAL: 536.jpg
+Test REAL: 24.jpg
+
+Duplicate Group 26
+MD5 Hash: 46cd66d7c0da78e8d6249812bb3be4a8
+Train REAL: 1049.jpg
+Train REAL: 1561.jpg
+Train REAL: 537.jpg
+Test REAL: 25.jpg
+
+Duplicate Group 27
+MD5 Hash: bb817dfa228755e382ceb8365956a43b
+Train REAL: 1050.jpg
+Train REAL: 1562.jpg
+Train REAL: 538.jpg
+Test REAL: 26.jpg
+
+Duplicate Group 28
+MD5 Hash: 70fd7a12e39960d39d6de860307f51d6
+Train REAL: 1051.jpg
+Train REAL: 1563.jpg
+Train REAL: 539.jpg
+Validation REAL: 27.jpg
+
+Duplicate Group 29
+MD5 Hash: 6f7c05084ee7770906d58114dc1d1669
+Train REAL: 1052.jpg
+Train REAL: 1564.jpg
+Train REAL: 540.jpg
+Validation REAL: 28.jpg
+
+Duplicate Group 30
+MD5 Hash: 4e69a18bcd4e9dd89614b0fc57da2b58
+Train REAL: 1053.jpg
+Train REAL: 1565.jpg
+Train REAL: 541.jpg
+Validation REAL: 29.jpg
+
+Duplicate Group 31
+MD5 Hash: d8fefc64d7c80e8e1cb83f9f070194c0
+Train REAL: 1054.jpg
+Train REAL: 1566.jpg
+Train REAL: 542.jpg
+Validation REAL: 30.jpg
+
+Duplicate Group 32
+MD5 Hash: 49c38d773b0de1649d4c04c31987d767
+Train REAL: 1055.jpg
+Train REAL: 1567.jpg
+Train REAL: 543.jpg
+Validation REAL: 31.jpg
+
+Duplicate Group 33
+MD5 Hash: 8ff43be069d85830743097844413126f
+Train REAL: 1056.jpg
+Train REAL: 1568.jpg
+Train REAL: 544.jpg
+Validation REAL: 32.jpg
+
+Duplicate Group 34
+MD5 Hash: 0c5469448e5e2306154dd160556859e2
+Train REAL: 1057.jpg
+Train REAL: 1569.jpg
+Train REAL: 545.jpg
+Validation REAL: 33.jpg
+
+Duplicate Group 35
+MD5 Hash: 5b7f73293cd0b6e5ee75b4d05924a491
+Train REAL: 1058.jpg
+Train REAL: 1570.jpg
+Train REAL: 546.jpg
+Validation REAL: 34.jpg
+
+Duplicate Group 36
+MD5 Hash: 2af58119c06e8fbabf66cc7d21a032d0
+Train REAL: 1059.jpg
+Train REAL: 1571.jpg
+Validation REAL: 35.jpg
+
+Duplicate Group 37
+MD5 Hash: 2a7964d7ff3ce3d083bc7aca53bb284b
+Train REAL: 1060.jpg
+Train REAL: 1572.jpg
+Train REAL: 548.jpg
+Validation REAL: 36.jpg
+
+Duplicate Group 38
+MD5 Hash: 60032843ff5fbb2468a0238e32f675e7
+Train REAL: 1061.jpg
+Train REAL: 1573.jpg
+Train REAL: 549.jpg
+Validation REAL: 37.jpg
+
+Duplicate Group 39
+MD5 Hash: b091c909bfbe82ec1cf448864d3204ce
+Train REAL: 1062.jpg
+Train REAL: 1574.jpg
+Train REAL: 550.jpg
+Validation REAL: 38.jpg
+
+Duplicate Group 40
+MD5 Hash: 23f37e1a93fefa4fedef673427771491
+Train REAL: 1063.jpg
+Train REAL: 1575.jpg
+Train REAL: 551.jpg
+Validation REAL: 39.jpg
+
+Duplicate Group 41
+MD5 Hash: 6a2e682307c3f57edbb4682079f43af9
+Train REAL: 1064.jpg
+Train REAL: 1576.jpg
+Train REAL: 552.jpg
+Validation REAL: 40.jpg
+
+Duplicate Group 42
+MD5 Hash: 45b0b813675f1d4993b6c065ee605f8f
+Train REAL: 1065.jpg
+Train REAL: 1577.jpg
+Train REAL: 553.jpg
+Validation REAL: 41.jpg
+
+Duplicate Group 43
+MD5 Hash: 52b222d8e10d4233cf9358588d75424f
+Train REAL: 1066.jpg
+Train REAL: 1578.jpg
+Train REAL: 554.jpg
+Validation REAL: 42.jpg
+
+Duplicate Group 44
+MD5 Hash: 0f7ee13cd563bb4454967397e3c74af3
+Train REAL: 1067.jpg
+Train REAL: 1579.jpg
+Train REAL: 555.jpg
+Validation REAL: 43.jpg
+
+Duplicate Group 45
+MD5 Hash: 5afe41818b491c2955d9bbab401c8f68
+Train REAL: 1068.jpg
+Train REAL: 1580.jpg
+Train REAL: 556.jpg
+Validation REAL: 44.jpg
+
+Duplicate Group 46
+MD5 Hash: 65967afbb92908a3eb0812f87fda1e41
+Train REAL: 1069.jpg
+Train REAL: 1581.jpg
+Train REAL: 557.jpg
+Validation REAL: 45.jpg
+
+Duplicate Group 47
+MD5 Hash: 9831c4aca742ae8c29d0c905f740f01f
+Train REAL: 1070.jpg
+Train REAL: 1582.jpg
+Train REAL: 558.jpg
+Validation REAL: 46.jpg
+
+Duplicate Group 48
+MD5 Hash: d908776d3a6269a2e0e50189506bdd8e
+Train REAL: 1071.jpg
+Train REAL: 1583.jpg
+Train REAL: 559.jpg
+Validation REAL: 47.jpg
+
+Duplicate Group 49
+MD5 Hash: 7502bf7a9d7bdd19a53ba6bbcba121c2
+Train REAL: 1072.jpg
+Train REAL: 1584.jpg
+Train REAL: 560.jpg
+Validation REAL: 48.jpg
+
+Duplicate Group 50
+MD5 Hash: 3e8f622cb30f1bdae10aa31dc12b3825
+Train REAL: 1073.jpg
+Train REAL: 1585.jpg
+Train REAL: 561.jpg
+Validation REAL: 49.jpg
+
+Duplicate Group 51
+MD5 Hash: 9f5cfb9470392deb2ddb5565b4b516d5
+Train REAL: 1074.jpg
+Train REAL: 1586.jpg
+Train REAL: 562.jpg
+Validation REAL: 50.jpg
+
+Duplicate Group 52
+MD5 Hash: 1a2696c1823c47ed7065493a48ff4ce5
+Train REAL: 1075.jpg
+Train REAL: 1587.jpg
+Train REAL: 563.jpg
+Validation REAL: 51.jpg
+
+Duplicate Group 53
+MD5 Hash: 7527386b4cd0a48ee2bcc58204a23d50
+Train REAL: 1076.jpg
+Train REAL: 1588.jpg
+Train REAL: 564.jpg
+Validation REAL: 52.jpg
+
+Duplicate Group 54
+MD5 Hash: 44a753f79b83b4bd8c9286bedd8803cf
+Train REAL: 1077.jpg
+Train REAL: 1589.jpg
+Train REAL: 565.jpg
+Validation REAL: 53.jpg
+
+Duplicate Group 55
+MD5 Hash: 802310930cad2a5b936ca423d84331a7
+Train FAKE: 090_13.png
+Train FAKE: 094_13.png
+Train FAKE: 098_9.png
+Train FAKE: 102_12.png
+Train FAKE: 107_9.png
+Validation FAKE: 085_11.png
+
+Duplicate Group 56
+MD5 Hash: b764f515ffb47e4fc13871e8c97836bd
+Train FAKE: 1024.jpg
+Train FAKE: 1536.jpg
+Train FAKE: 512.jpg
+Test FAKE: 0.jpg
+
+Duplicate Group 57
+MD5 Hash: 7c74a8530f2dd2a1e7929fcbe939f7c4
+Train FAKE: 1025.jpg
+Train FAKE: 1537.jpg
+Train FAKE: 513.jpg
+Test FAKE: 1.jpg
+
+Duplicate Group 58
+MD5 Hash: 2a57514c59612cfe45703227dab67b46
+Train FAKE: 1026.jpg
+Train FAKE: 1538.jpg
+Train FAKE: 514.jpg
+Test FAKE: 2.jpg
+
+Duplicate Group 59
+MD5 Hash: a6bc067c1f91351b6d7c4cff501bd521
+Train FAKE: 1027.jpg
+Train FAKE: 1539.jpg
+Train FAKE: 515.jpg
+Test FAKE: 3.jpg
+
+Duplicate Group 60
+MD5 Hash: 570243a1bb51d97214440ed73c5fddd6
+Train FAKE: 1028.jpg
+Train FAKE: 1540.jpg
+Train FAKE: 516.jpg
+Test FAKE: 4.jpg
+
+Duplicate Group 61
+MD5 Hash: c3655f2072ee4c71b5c24c4a39651bbf
+Train FAKE: 1029.jpg
+Train FAKE: 1541.jpg
+Train FAKE: 517.jpg
+Test FAKE: 5.jpg
+
+Duplicate Group 62
+MD5 Hash: 274bd03591fe6c9d99e6ebeed05a3394
+Train FAKE: 1030.jpg
+Train FAKE: 1542.jpg
+Train FAKE: 518.jpg
+Test FAKE: 6.jpg
+
+Duplicate Group 63
+MD5 Hash: b7718954ec79a70829593247f9bc2e4d
+Train FAKE: 1031.jpg
+Train FAKE: 1543.jpg
+Train FAKE: 519.jpg
+Test FAKE: 7.jpg
+
+Duplicate Group 64
+MD5 Hash: dda25d44cb776a6b60b885471518aeab
+Train FAKE: 1032.jpg
+Train FAKE: 1544.jpg
+Train FAKE: 520.jpg
+Test FAKE: 8.jpg
+
+Duplicate Group 65
+MD5 Hash: 35b1466a852d9d5d1d855f518314ed73
+Train FAKE: 1033.jpg
+Train FAKE: 1545.jpg
+Train FAKE: 521.jpg
+Test FAKE: 9.jpg
+
+Duplicate Group 66
+MD5 Hash: df42c4a268b457bdaf957d925d0691db
+Train FAKE: 1034.jpg
+Train FAKE: 1546.jpg
+Train FAKE: 522.jpg
+Test FAKE: 10.jpg
+
+Duplicate Group 67
+MD5 Hash: a2243050a3e3cc068b775b689295e576
+Train FAKE: 1035.jpg
+Train FAKE: 1547.jpg
+Train FAKE: 523.jpg
+Test FAKE: 11.jpg
+
+Duplicate Group 68
+MD5 Hash: bde4efe843f494643a3b605118255570
+Train FAKE: 1036.jpg
+Train FAKE: 1548.jpg
+Train FAKE: 524.jpg
+Test FAKE: 12.jpg
+
+Duplicate Group 69
+MD5 Hash: 352787ae5dd3106ceb72375a1edd2795
+Train FAKE: 1037.jpg
+Train FAKE: 1549.jpg
+Train FAKE: 525.jpg
+Test FAKE: 13.jpg
+
+Duplicate Group 70
+MD5 Hash: b78b9fcdcce58710409d1ba4c25ee5e4
+Train FAKE: 1038.jpg
+Train FAKE: 1550.jpg
+Train FAKE: 526.jpg
+Test FAKE: 14.jpg
+
+Duplicate Group 71
+MD5 Hash: 12bac71c19da06f3a39d0144c2cf0f83
+Train FAKE: 1039.jpg
+Train FAKE: 1551.jpg
+Train FAKE: 527.jpg
+Test FAKE: 15.jpg
+
+Duplicate Group 72
+MD5 Hash: 26d5368f21c05e3d31111498d82fbccc
+Train FAKE: 1040.jpg
+Train FAKE: 1552.jpg
+Train FAKE: 528.jpg
+Test FAKE: 16.jpg
+
+Duplicate Group 73
+MD5 Hash: 167de6439a1e930d43f206ed1b17ddbc
+Train FAKE: 1041.jpg
+Train FAKE: 1553.jpg
+Train FAKE: 529.jpg
+Test FAKE: 17.jpg
+
+Duplicate Group 74
+MD5 Hash: 86887f8fd7a769bba3826baebcef2ddd
+Train FAKE: 1042.jpg
+Train FAKE: 1554.jpg
+Train FAKE: 530.jpg
+Test FAKE: 18.jpg
+
+Duplicate Group 75
+MD5 Hash: 000bb500a4f10c57e5cfb66642a5ec02
+Train FAKE: 1043.jpg
+Train FAKE: 1555.jpg
+Train FAKE: 531.jpg
+Test FAKE: 19.jpg
+
+Duplicate Group 76
+MD5 Hash: 71addee1e1193f4bb31267709d791c69
+Train FAKE: 1044.jpg
+Train FAKE: 1556.jpg
+Train FAKE: 532.jpg
+Test FAKE: 20.jpg
+
+Duplicate Group 77
+MD5 Hash: 763358552030f02db9b12462622687d7
+Train FAKE: 1045.jpg
+Train FAKE: 1557.jpg
+Train FAKE: 533.jpg
+Test FAKE: 21.jpg
+
+Duplicate Group 78
+MD5 Hash: 817a84c51f8d82d68c602097e068883b
+Train FAKE: 1046.jpg
+Train FAKE: 1558.jpg
+Train FAKE: 534.jpg
+Validation FAKE: 22.jpg
+
+Duplicate Group 79
+MD5 Hash: 80a2a997a1ce269b9dbb7b7006f72872
+Train FAKE: 1047.jpg
+Train FAKE: 1559.jpg
+Train FAKE: 535.jpg
+Validation FAKE: 23.jpg
+
+Duplicate Group 80
+MD5 Hash: ccc11dfe3e115cc19be2dc7c3b689c1b
+Train FAKE: 1048.jpg
+Train FAKE: 1560.jpg
+Train FAKE: 536.jpg
+Validation FAKE: 24.jpg
+
+Duplicate Group 81
+MD5 Hash: 79e9794fa1b8975f2852a2c47ea7feff
+Train FAKE: 1049.jpg
+Train FAKE: 1561.jpg
+Train FAKE: 537.jpg
+Validation FAKE: 25.jpg
+
+Duplicate Group 82
+MD5 Hash: 56e5c4fc90c2423afbb1613bedfc7efa
+Train FAKE: 1050.jpg
+Train FAKE: 1562.jpg
+Train FAKE: 538.jpg
+Validation FAKE: 26.jpg
+
+Duplicate Group 83
+MD5 Hash: e6c3a433eecc8f55e298a8bc5b490835
+Train FAKE: 1051.jpg
+Train FAKE: 1563.jpg
+Train FAKE: 539.jpg
+Validation FAKE: 27.jpg
+
+Duplicate Group 84
+MD5 Hash: 515e70e456efa0e1f2513a73ba00ade2
+Train FAKE: 1052.jpg
+Train FAKE: 1564.jpg
+Train FAKE: 540.jpg
+Validation FAKE: 28.jpg
+
+Duplicate Group 85
+MD5 Hash: b03fe64e5b331dea01ea0a36e779073d
+Train FAKE: 1053.jpg
+Train FAKE: 1565.jpg
+Train FAKE: 541.jpg
+Validation FAKE: 29.jpg
+
+Duplicate Group 86
+MD5 Hash: 6258f9a9dd39504e147f764a4812c60d
+Train FAKE: 1054.jpg
+Train FAKE: 1566.jpg
+Train FAKE: 542.jpg
+Validation FAKE: 30.jpg
+
+Duplicate Group 87
+MD5 Hash: 5433bfe5b29fe3dfb8441262309a5ff7
+Train FAKE: 1055.jpg
+Train FAKE: 1567.jpg
+Train FAKE: 543.jpg
+Validation FAKE: 31.jpg
+
+Duplicate Group 88
+MD5 Hash: 5fb615509422c899b45cb2854213b544
+Train FAKE: 1056.jpg
+Train FAKE: 1568.jpg
+Train FAKE: 544.jpg
+Validation FAKE: 32.jpg
+
+Duplicate Group 89
+MD5 Hash: 4af5b872346b59bf035d8caefb1427f5
+Train FAKE: 1057.jpg
+Train FAKE: 1569.jpg
+Train FAKE: 545.jpg
+Validation FAKE: 33.jpg
+
+Duplicate Group 90
+MD5 Hash: 0e545e449377b8757397bb1811e30009
+Train FAKE: 1058.jpg
+Train FAKE: 1570.jpg
+Train FAKE: 546.jpg
+Validation FAKE: 34.jpg
+
+Duplicate Group 91
+MD5 Hash: 0ce163a93775915cb821ccf6e05971d9
+Train FAKE: 1059.jpg
+Train FAKE: 1571.jpg
+Train FAKE: 547.jpg
+Validation FAKE: 35.jpg
+
+Duplicate Group 92
+MD5 Hash: d5046902862003ef72b3318257f8471a
+Train FAKE: 1060.jpg
+Train FAKE: 1572.jpg
+Train FAKE: 548.jpg
+Validation FAKE: 36.jpg
+
+Duplicate Group 93
+MD5 Hash: a5dd1aae51e3d88a8ca28c679541b75b
+Train FAKE: 1061.jpg
+Train FAKE: 1573.jpg
+Train FAKE: 549.jpg
+Validation FAKE: 37.jpg
+
+Duplicate Group 94
+MD5 Hash: d6b0b56ecc5b9b983f3215ba934fe6a1
+Train FAKE: 1062.jpg
+Train FAKE: 1574.jpg
+Train FAKE: 550.jpg
+Validation FAKE: 38.jpg
+
+Duplicate Group 95
+MD5 Hash: f01effd6d0b1518de5d33775867663bb
+Train FAKE: 1063.jpg
+Train FAKE: 1575.jpg
+Train FAKE: 551.jpg
+Validation FAKE: 39.jpg
+
+Duplicate Group 96
+MD5 Hash: f33e550101237d134e6762bee39ce73a
+Train FAKE: 1064.jpg
+Train FAKE: 1576.jpg
+Train FAKE: 552.jpg
+Validation FAKE: 40.jpg
+
+Duplicate Group 97
+MD5 Hash: b05c8001c9b5a97b554fcfbaaae98281
+Train FAKE: 1065.jpg
+Train FAKE: 1577.jpg
+Train FAKE: 553.jpg
+Validation FAKE: 41.jpg
+
+Duplicate Group 98
+MD5 Hash: 7fcea072c56a7265362b0ecfe576682d
+Train FAKE: 1066.jpg
+Train FAKE: 1578.jpg
+Train FAKE: 554.jpg
+Validation FAKE: 42.jpg
+
+Duplicate Group 99
+MD5 Hash: bee156e0abe305d3a486d028ddad1cbc
+Train FAKE: 1067.jpg
+Train FAKE: 1579.jpg
+Train FAKE: 555.jpg
+Validation FAKE: 43.jpg
+
+Duplicate Group 100
+MD5 Hash: e292573d72721b3e43d6b19972155a67
+Train FAKE: 1068.jpg
+Train FAKE: 1580.jpg
+Train FAKE: 556.jpg
+Validation FAKE: 44.jpg
+
+Duplicate Group 101
+MD5 Hash: 3a2c69892cc9c2ca752e8b596fca5235
+Train FAKE: 1069.jpg
+Train FAKE: 1581.jpg
+Train FAKE: 557.jpg
+Validation FAKE: 45.jpg
+
+Duplicate Group 102
+MD5 Hash: 896f3b7ab4b9487d8f5ed804ec1ad7de
+Train FAKE: 1070.jpg
+Train FAKE: 1582.jpg
+Train FAKE: 558.jpg
+Validation FAKE: 46.jpg
+
+Duplicate Group 103
+MD5 Hash: 02fe28ecb7370ef5ba04e7e5524549f6
+Train FAKE: 1071.jpg
+Train FAKE: 1583.jpg
+Train FAKE: 559.jpg
+Validation FAKE: 47.jpg
+
+Duplicate Group 104
+MD5 Hash: ee6344db3ea0fd1eca80a0003040f204
+Train FAKE: 1072.jpg
+Train FAKE: 1584.jpg
+Train FAKE: 560.jpg
+Validation FAKE: 48.jpg
+
+Duplicate Group 105
+MD5 Hash: 8772756d46bf55462ede51f1b9812af0
+Train FAKE: 1073.jpg
+Train FAKE: 1585.jpg
+Train FAKE: 561.jpg
+Validation FAKE: 49.jpg
+
+Duplicate Group 106
+MD5 Hash: 9abe7ab56a6e8ce94d5956d66e60c9c5
+Train FAKE: 1074.jpg
+Train FAKE: 1586.jpg
+Train FAKE: 562.jpg
+Validation FAKE: 50.jpg
+
+Duplicate Group 107
+MD5 Hash: 42c4cff89bb316f0adcccc2b12bda834
+Train FAKE: 1075.jpg
+Train FAKE: 1587.jpg
+Train FAKE: 563.jpg
+Validation FAKE: 51.jpg
+
+Duplicate Group 108
+MD5 Hash: 458ede60b62acd5b3d4faf2c4e5f4e5a
+Train FAKE: 1076.jpg
+Train FAKE: 1588.jpg
+Train FAKE: 564.jpg
+Validation FAKE: 52.jpg
+
+Duplicate Group 109
+MD5 Hash: 2d154ab8977c1c8d879783d6e9760228
+Train FAKE: 1077.jpg
+Train FAKE: 1589.jpg
+Train FAKE: 565.jpg
+Validation FAKE: 53.jpg
+
+Duplicate Group 110
+MD5 Hash: 0b6a01dc9e33ca177eda72419cae2d81
+Train FAKE: 1078.jpg
+Train FAKE: 1590.jpg
+Train FAKE: 566.jpg
+Validation FAKE: 54.jpg
+
+Duplicate Group 111
+MD5 Hash: 3ad9bde21ff6e4db12b88e9929f99dd7
+Train FAKE: 1079.jpg
+Train FAKE: 1591.jpg
+Train FAKE: 567.jpg
+Validation FAKE: 55.jpg
+
+Duplicate Group 112
+MD5 Hash: 291761c2780dd06e5baae8a57823c42e
+Train FAKE: 1080.jpg
+Train FAKE: 1592.jpg
+Train FAKE: 568.jpg
+Validation FAKE: 56.jpg
+
+Duplicate Group 113
+MD5 Hash: 3bfda3bfd020168a1aba75aec5a0a085
+Train FAKE: 1081.jpg
+Train FAKE: 1593.jpg
+Train FAKE: 569.jpg
+Validation FAKE: 57.jpg
+
+Duplicate Group 114
+MD5 Hash: 97eb25ad95888574f36fac8e7b514114
+Train FAKE: 1082.jpg
+Train FAKE: 1594.jpg
+Train FAKE: 570.jpg
+Validation FAKE: 58.jpg
+
+Duplicate Group 115
+MD5 Hash: c9f4f153e5f58115bc5e49c0215ae206
+Train FAKE: 1083.jpg
+Train FAKE: 1595.jpg
+Train FAKE: 571.jpg
+Validation FAKE: 59.jpg
+
+Duplicate Group 116
+MD5 Hash: 0bd47262bb3f9910489e9f1277f68d9d
+Train FAKE: 1084.jpg
+Train FAKE: 1596.jpg
+Train FAKE: 572.jpg
+Validation FAKE: 60.jpg
+
+Duplicate Group 117
+MD5 Hash: 22577f002f48c6026c60f07da3bb2b8c
+Train FAKE: 1085.jpg
+Train FAKE: 1597.jpg
+Train FAKE: 573.jpg
+Validation FAKE: 61.jpg
+
+Duplicate Group 118
+MD5 Hash: 49543535574afdc081e59a17c84e18e0
+Train FAKE: 1086.jpg
+Train FAKE: 1598.jpg
+Train FAKE: 574.jpg
+Validation FAKE: 62.jpg
+
+Duplicate Group 119
+MD5 Hash: f83819365553f8caf57a1b7c301f919a
+Train FAKE: 1087.jpg
+Train FAKE: 1599.jpg
+Train FAKE: 575.jpg
+Validation FAKE: 63.jpg
+
+Duplicate Group 120
+MD5 Hash: eff63bebddc973b52e36426617c80db1
+Train FAKE: 1088.jpg
+Train FAKE: 1600.jpg
+Train FAKE: 576.jpg
+Validation FAKE: 64.jpg
+
+Duplicate Group 121
+MD5 Hash: ac97b77228a08aa84c08141422169b14
+Train FAKE: 1089.jpg
+Train FAKE: 1601.jpg
+Train FAKE: 577.jpg
+Validation FAKE: 65.jpg
+
+Duplicate Group 122
+MD5 Hash: 0538f610729a6560b2d7ca50335cf853
+Train FAKE: 1090.jpg
+Train FAKE: 1602.jpg
+Train FAKE: 578.jpg
+Validation FAKE: 66.jpg
+
+Duplicate Group 123
+MD5 Hash: c1ca78c9ca11fa0ad8f3d7df59bd0111
+Train FAKE: 1091.jpg
+Train FAKE: 1603.jpg
+Train FAKE: 579.jpg
+Validation FAKE: 67.jpg
+
+Duplicate Group 124
+MD5 Hash: 371dbf7867d6d781d2c157781ce0d6ff
+Train FAKE: 1092.jpg
+Train FAKE: 1604.jpg
+Train FAKE: 580.jpg
+Validation FAKE: 68.jpg
+
+Duplicate Group 125
+MD5 Hash: 547160305a0ac1f59bfc81613bd5b512
+Train FAKE: 1093.jpg
+Train FAKE: 1605.jpg
+Train FAKE: 581.jpg
+Validation FAKE: 69.jpg
+
+Duplicate Group 126
+MD5 Hash: b7b792362810a14ea85018e64aa3feca
+Train FAKE: 1094.jpg
+Train FAKE: 1606.jpg
+Train FAKE: 582.jpg
+Validation FAKE: 70.jpg
+
+Duplicate Group 127
+MD5 Hash: 5009a983868e41c8e348c0edbcfe0803
+Train FAKE: 1095.jpg
+Train FAKE: 1607.jpg
+Train FAKE: 583.jpg
+Validation FAKE: 71.jpg
+
+Duplicate Group 128
+MD5 Hash: fb8c8faa3d0afbcc8f3a0f9c6a501f38
+Train FAKE: 1097.jpg
+Train FAKE: 1609.jpg
+Train FAKE: 585.jpg
+Validation FAKE: 73.jpg
+
+Duplicate Group 129
+MD5 Hash: e0cb4d70a6aac0a81f1e9c6e1a55c78d
+Train FAKE: 1098.jpg
+Train FAKE: 1610.jpg
+Train FAKE: 586.jpg
+Validation FAKE: 74.jpg
+
+Duplicate Group 130
+MD5 Hash: 4233c973bee1ad386f8de9d160e7cea2
+Train FAKE: 1099.jpg
+Train FAKE: 1611.jpg
+Train FAKE: 587.jpg
+Validation FAKE: 75.jpg
+
+Duplicate Group 131
+MD5 Hash: a654d92a5fd8ed65670a5a53138e7449
+Train FAKE: 1100.jpg
+Train FAKE: 1612.jpg
+Train FAKE: 588.jpg
+Validation FAKE: 76.jpg
+
+Duplicate Group 132
+MD5 Hash: e04ae65dd872704429d328ebafb2e638
+Train FAKE: 1101.jpg
+Train FAKE: 1613.jpg
+Train FAKE: 589.jpg
+Validation FAKE: 77.jpg
+
+Duplicate Group 133
+MD5 Hash: eabdb2f7a26e6f624b489f5a0b5f2a5a
+Train FAKE: 1102.jpg
+Train FAKE: 1614.jpg
+Train FAKE: 590.jpg
+Validation FAKE: 78.jpg
+
+Duplicate Group 134
+MD5 Hash: 044452697fb3ffbf6b4e85ecc6dfb0a1
+Train FAKE: 1103.jpg
+Train FAKE: 1615.jpg
+Train FAKE: 591.jpg
+Validation FAKE: 79.jpg
+
+Duplicate Group 135
+MD5 Hash: 3b605a1acc0dec28ceed0b9635064a59
+Train FAKE: 1104.jpg
+Train FAKE: 1616.jpg
+Train FAKE: 592.jpg
+Validation FAKE: 80.jpg
+
+Duplicate Group 136
+MD5 Hash: 8c31ebf443ff5528f11deb5635eb210c
+Train FAKE: 1105.jpg
+Train FAKE: 1617.jpg
+Train FAKE: 593.jpg
+Validation FAKE: 81.jpg
+
+Duplicate Group 137
+MD5 Hash: 27a12b8404c549a1b658aefd0b544be4
+Train FAKE: 1106.jpg
+Train FAKE: 1618.jpg
+Train FAKE: 594.jpg
+Validation FAKE: 82.jpg
+
+Duplicate Group 138
+MD5 Hash: 441cb2a7366ed122cfadc6c97e6b0480
+Train FAKE: 1107.jpg
+Train FAKE: 1619.jpg
+Train FAKE: 595.jpg
+Validation FAKE: 83.jpg
+
+Duplicate Group 139
+MD5 Hash: b136e76bf0e4e75c9bd803a139ecb302
+Train FAKE: 1108.jpg
+Train FAKE: 1620.jpg
+Train FAKE: 596.jpg
+Validation FAKE: 84.jpg
+
+Duplicate Group 140
+MD5 Hash: 33838159d17debdf5d8add211657c1fc
+Train FAKE: 1109.jpg
+Train FAKE: 1621.jpg
+Train FAKE: 597.jpg
+Validation FAKE: 85.jpg
+
+Duplicate Group 141
+MD5 Hash: 53c6ecaca306bcf0bc75a0a2393b7dbc
+Train FAKE: 1110.jpg
+Train FAKE: 1622.jpg
+Train FAKE: 598.jpg
+Validation FAKE: 86.jpg
+
+Duplicate Group 142
+MD5 Hash: 4799e51047831e913b496878f46c546d
+Train FAKE: 1111.jpg
+Train FAKE: 1623.jpg
+Train FAKE: 599.jpg
+Validation FAKE: 87.jpg
+
+Duplicate Group 143
+MD5 Hash: 66d421e1bdbed81c4136560019c69d62
+Train FAKE: 1112.jpg
+Train FAKE: 1624.jpg
+Train FAKE: 600.jpg
+Validation FAKE: 88.jpg
+
+Duplicate Group 144
+MD5 Hash: 1972c01cc061f4aa818bbbe376614278
+Train FAKE: 1113.jpg
+Train FAKE: 1625.jpg
+Train FAKE: 601.jpg
+Validation FAKE: 89.jpg
+
+Duplicate Group 145
+MD5 Hash: 42b38f867f2a9fd5a697281e338fd25c
+Train FAKE: 1114.jpg
+Train FAKE: 1626.jpg
+Train FAKE: 602.jpg
+Validation FAKE: 90.jpg
+
+Duplicate Group 146
+MD5 Hash: 5835fb67381463b9263b75bc416b4f42
+Train FAKE: 1608.jpg
+Train FAKE: 584.jpg
+Validation FAKE: 72.jpg
